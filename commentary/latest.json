@@ -1,10 +1,11 @@
 {
- "version": "v6",
+ "version": "v7",
  "ml": [
   "mat",
   "mar",
   "luk",
   "joh",
+  "act",
   "rev"
  ]
 }
