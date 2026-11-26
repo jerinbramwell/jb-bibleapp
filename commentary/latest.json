@@ -1,11 +1,13 @@
 {
- "version": "v8",
+ "version": "v9",
  "ml": [
   "mat",
   "mar",
   "luk",
   "joh",
   "act",
+  "rom",
+  "1co",
   "rev"
  ]
 }
