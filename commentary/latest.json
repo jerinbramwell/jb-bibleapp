@@ -1,5 +1,5 @@
 {
- "version": "v9",
+ "version": "v10",
  "ml": [
   "mat",
   "mar",
@@ -8,6 +8,8 @@
   "act",
   "rom",
   "1co",
+  "2co",
+  "gal",
   "rev"
  ]
 }
