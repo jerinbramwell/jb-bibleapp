@@ -1,5 +1,5 @@
 {
- "version": "v16",
+ "version": "v17",
  "ml": [
   "mat",
   "mar",
@@ -21,6 +21,7 @@
   "phm",
   "heb",
   "jas",
+  "1pe",
   "rev"
  ]
 }
