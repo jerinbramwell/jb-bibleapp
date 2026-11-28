@@ -2,7 +2,7 @@
 
 The Malayalam Bible published by the British and Foreign Bible Society in 1910 (public domain), one JSON file
 per book, for the app's Malayalam version switch. The app loads a book from jsDelivr, pinned to the tag
-`bible-1910-v1`, when the 1910 text is chosen (the default); its built-in Malayalam text is the IRV.
+`bible-1910-v2`, when the 1910 text is chosen (the default); its built-in Malayalam text is the IRV.
 
 ```json
 { "bookId": "gen", "version": "Sathyavedapusthakam 1910", "chapters": { "1": { "1": "ആദിയിൽ ദൈവം ആകാശവും ഭൂമിയും സൃഷ്ടിച്ചു.", "2": "…" } } }
@@ -15,7 +15,7 @@ Book ids match the app (`gen` … `sng` … `jas` … `1jn` … `rev`).
 - Digital text in contemporary orthography by The Free Bible Foundation, from eBible.org (`mal2015`), listed
   there as public domain.
 - Titus is taken from The Free Bible Foundation's own repository
-  (github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910, with ൎ written as ർ), because the eBible copy of
+  (github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910, with ൎ written as ർ and ൌ as ൗ, as in the other books), because the eBible copy of
   Titus is damaged: verse 1 begins with stray test text and chapters 2 and 3 repeat chapter 1.
 - Footnotes, cross-references, picture captions and the edition's asterisk marks are left out.
 
